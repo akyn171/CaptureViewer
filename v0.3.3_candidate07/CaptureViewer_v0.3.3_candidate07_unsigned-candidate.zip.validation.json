@@ -1,0 +1,13 @@
+{
+  "Timestamp": "2026-09-29T00:28:22.9854933+09:00",
+  "Zip": "CaptureViewer_v0.3.3_candidate07_unsigned-candidate.zip",
+  "Mode": "Candidate",
+  "Files": 106,
+  "Bytes": 852459,
+  "SHA256": "A65EF28F6D7C0C49A71089169B1610F216DD4620870219E923A25FFD05BA80BB",
+  "AllEntriesMatch": true,
+  "Errors": [],
+  "SignatureGatePassed": false,
+  "SacExecutionVerified": false,
+  "PersonalSettingsIncluded": false
+}
